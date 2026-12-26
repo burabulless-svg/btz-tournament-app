@@ -1,0 +1,8 @@
+{
+  "appId": "com.bura.btz",
+  "appName": "BTZ",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
